@@ -44,6 +44,7 @@ while True:
 
             center_x = int(x + w / 2)
             center_y = int(y + h /2)
+            cv2.circle(frame, (center_x,center_y), 5, (0,0,255), -1)
 
 
 
